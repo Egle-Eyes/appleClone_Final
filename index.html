@@ -7,8 +7,101 @@
     <link rel="stylesheet" href="./css/bootstrap.css" />
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body>
-    <script src="./js/jquery.js"></script>
-    <script src="./js/script.js"></script>
+  <body id="page-top">
+    <!-- Header navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top header-wrapper">
+      <div class="container">
+        <a class="logo-link navbar-brand js-scroll-trigger" href="#"
+          ><img src="images/icons/logo.png"
+        /></a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#navbarResponsive"
+          aria-controls="navbarResponsive"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav nav-fill w-100">
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="/mac/">Mac</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#">iphone</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#">ipad</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#">watch</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#">tv</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#">Music</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#">Support</a>
+            </li>
+            <li>
+              <a class="search-link nav-link js-scroll-trigger" href="#"
+                ><img src="images/icons/search-icon.png"
+              /></a>
+            </li>
+            <li>
+              <a class="cart-link nav-link js-scroll-trigger" href="/cart/"
+                ><img src="images/icons/cart.png"
+              /></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="searchbox">
+      <form>
+        <input type="text" name="searchbox" />
+        <button id="submitButton" class="btn btn-primary" type="submit">
+          Search
+        </button>
+      </form>
+    </section>
+
+    <!-- Main highlight section -->
+
+    <section class="main-highlight-wrapper">
+      <div class="container">
+        <div
+          class="row h-100 align-items-center justify-content-center text-center"
+        >
+          <div class="col-12">
+            <div class="model">16-inch model</div>
+
+            <div class="product-title">MacBook Pro</div>
+
+            <div class="brief-description">The best for the brightest.</div>
+
+            <div class="links-wrapper">
+              <ul>
+                <li><a href="">Learn more</a></li>
+                <li><a href="">Buy</a></li>
+              </ul>
+            </div>
+
+            <div class="main-image-wrapper">
+              <img src="images/home/mac-laptop.jpg" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./js/jequery.js"></script>
+    <script src="./js/script.js">/script>
   </body>
 </html>
