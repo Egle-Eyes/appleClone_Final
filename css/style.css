@@ -19,6 +19,52 @@ body {
 /* Second Highlight Section */
 .second-hightlight-wrapper {
   background-image: url("../images/home/iphone11-pro-bg.jpg");
+/* Header Style */
+.header-wrapper {
+  background: rgba(25, 104, 118, 0.8);
+  font-weight: 400;
+  font-size: 0.75em;
+}
+.logo-link {
+  width: 18px;
+  display: block;
+}
+.search-link,
+.cart-link {
+  width: 55px;
+  display: block;
+  padding: 0 20px !important;
+}
+.navbar {
+  padding: 0;
+}
+.navbar-light .navbar-nav .nav-link {
+  color: #fff;
+}
+.navbar-brand {
+  padding: 0;
+}
+.navbar-nav .nav-link {
+  padding-top: 0;
+  padding-bottom: 0;
+  height: 44px;
+  line-height: 44px;
+}
+.navbar-light .navbar-toggler-icon {
+  background-image: url("../images/icons/humberger.png");
+}
+
+
+
+/*Sixth Highlight Section */
+.sixth-heghlight-wrapper {
+  background: #fff;
+}
+.product-title-small {
+  font-weight: 700;
+  font-size: 45px;
+}
+.sixth-heghlight-wrapper .left-side-inner-wrapper {
   height: 580px;
   background-position: center;
   background-repeat: no-repeat;
@@ -43,10 +89,22 @@ body {
 /* Third Highlight Section */
 .third-highlight-wrapper {
   background-image: url("../images/home/iphone11-bg.jpg");
+  background-image: url("../images/home/macbook-pro.jpg");
+  padding-top: 54px;
+  background-size: initial;
+  background-color: #fafafa;
+  background-position: bottom;
+}
+.sixth-heghlight-wrapper .right-side-inner-wrapper {
   height: 580px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
   text-align: center;
   padding: 65px 20px;
+  padding-top: 54px;
+  background-image: url("../images/home/new-ipad.jpg");
+  background-size: initial;
+  background-color: #000;
+  background-position: bottom;
 }
