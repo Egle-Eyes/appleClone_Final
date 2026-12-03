@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -12,6 +13,12 @@ body {
   color: #000;
 }
 
+
+
+
+/* Second Highlight Section */
+.second-hightlight-wrapper {
+  background-image: url("../images/home/iphone11-pro-bg.jpg");
 /* Header Style */
 .header-wrapper {
   background: rgba(25, 104, 118, 0.8);
@@ -63,6 +70,25 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
   text-align: center;
+  padding: 65px 20px;
+  color: #fff;
+}
+.title-wraper {
+  font-weight: 600;
+  font-size: 56px;
+}
+.description-wrapper {
+  font-size: 26px;
+  padding: 10px 0;
+}
+.price-wrapper {
+  color: #86868b;
+  font-size: 0.85em;
+}
+
+/* Third Highlight Section */
+.third-highlight-wrapper {
+  background-image: url("../images/home/iphone11-bg.jpg");
   background-image: url("../images/home/macbook-pro.jpg");
   padding-top: 54px;
   background-size: initial;
@@ -75,6 +101,7 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
   text-align: center;
+  padding: 65px 20px;
   padding-top: 54px;
   background-image: url("../images/home/new-ipad.jpg");
   background-size: initial;
